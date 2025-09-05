@@ -1,0 +1,14 @@
+.background-purple {
+    background-color: #E44C53;
+}
+/*.background-purple:hover {
+    background-color: #9284d6 !important;
+}*/
+.color-purple {
+    color: #E44C53;
+}
+
+.page-item.active .page-link {
+    background-color: #00DF98 ;
+    border-color: #00DF98 ;
+}

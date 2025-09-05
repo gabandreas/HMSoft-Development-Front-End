@@ -1,0 +1,90 @@
+   a {
+    text-decoration: none;
+    cursor: pointer;
+  }
+  .module {
+    margin-bottom: 3vh;
+  }
+  .module .img-module{
+    height: 120px;
+    width: 120px;
+    z-index: 1;
+    position: absolute;
+    top: -25px;
+    left: -25px;
+  }
+  .module .card-    module {
+    height: 50px;
+    width: 100%;
+    padding: 1vh;
+    margin-left: 20px;
+  }
+  .module .card-module a {
+    margin-left: 35px;
+    color: #000;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .module .card-module:hover {
+    border: 1px solid #E44C53;
+  }
+  .module .card-module a:hover {
+    color: #E44C53;
+  }
+  
+  .sparator {
+    width: 35px;
+    border-bottom: 2px solid #E6FCF5;
+    height: 22px;
+  }
+  .sparator.active {
+    border-bottom: 2px solid #00DF98;
+  }
+  .list-form .card {
+    border-radius: 25px;
+    background-color: #E6FCF5;
+    border: none;
+  }
+  .list-form .card.active {
+    border-radius: 30px;
+    background-color: #00DF98;
+    color: #fff;
+    border: none;
+  }
+  .list-form .card.card-body {
+    padding: 1vh;
+  }
+  
+  .form-group .error {
+    color: #E44C53;
+    /* font-size: 1.5vh;
+    padding-left: 1vh; */
+  }
+  
+  
+  .btn-ijo {
+    background-color: #00DF98; 
+    color: #fff !important; 
+    font-weight: 600;
+    font-family: Nunito Sans;
+  }
+  .btn-ijo:hover{
+    background-color: #00CB8A; 
+    color: #fff; 
+  }
+  
+  .btn-kembali {
+    font-family: Nunito Sans;
+    font-weight: 600;
+    color: #00DF98 !important;
+    background-color: #fff;
+    border-radius: 5px;
+    border: #00DF98 2px solid;
+  }
+  
+  .btn-kembali:hover {
+    color: #00DF98 !important;
+    background-color: #E6FCF5;
+  }
+  
+  

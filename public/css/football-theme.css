@@ -1,0 +1,59 @@
+body {
+    background-color: #f0f0f0; /* Warna latar belakang kalem */
+    color: #333; /* Warna teks yang nyaman untuk dibaca */
+    font-family: 'Courier New', Courier, monospace; /* Font yang sederhana */
+}
+
+/* Editor styles */
+.monaco-editor {
+    background-color: #ffffff; /* Warna latar belakang editor */
+    border: 1px solid #dcdcdc; /* Garis tepi editor */
+}
+
+/* Selected text color */
+.monaco-editor .selected-text {
+    background-color: #aeeeee; /* Warna latar belakang untuk teks yang dipilih */
+    color: #000000; /* Warna teks yang dipilih */
+}
+
+/* Cursor color */
+.cursor {
+    border-left: 2px solid #006400; /* Warna kursor */
+}
+
+/* Comment styles */
+.comment {
+    color: #808080; /* Warna komentar */
+}
+
+/* Keyword styles */
+.keyword {
+    color: #0000ff; /* Warna untuk keyword */
+}
+
+/* String styles */
+.string {
+    color: #a31515; /* Warna untuk string */
+}
+
+/* Function styles */
+.function {
+    color: #795e26; /* Warna untuk fungsi */
+}
+
+/* Link styles */
+a {
+    color: #0066cc; /* Warna untuk link */
+}
+
+/* Terminal background */
+.terminal {
+    background-color: #f5f5f5; /* Warna latar belakang terminal */
+    color: #333; /* Warna teks terminal */
+}
+
+/* Status bar */
+.statusbar {
+    background-color: #e7e7e7; /* Warna status bar */
+    color: #333; /* Warna teks status bar */
+}

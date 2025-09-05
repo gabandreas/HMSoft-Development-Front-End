@@ -1,0 +1,839 @@
+*, html{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+@import url('https://fonts.googleapis.com/css?family=Nunito+Sans:400,500,600,700,800,900');
+@import url('https://fonts.googleapis.com/css?family=Sofia+Sans:400,500,600,700,800,900');
+
+.logo-custom{
+    width: 150px;
+}
+
+
+
+
+
+nav button{
+        
+        border: none;
+        outline: none;
+        padding: 8px;
+        width: 100px;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+        margin: 20px 0;
+        font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        border-radius: 5px;
+        background: #4F8EFF;
+    }
+
+
+
+nav button a{
+    text-decoration: none;
+    color: white;
+}    
+
+.navbar-nav .nav-link {
+  color: black !important; 
+}
+
+.navbar-nav .nav-link:hover {
+  color: #00DF98 !important; 
+}
+
+section{
+    margin: auto;
+    display: flex;
+}
+
+
+    #HMS-text{
+    font-family: Rubik, sans-serif;
+    font-size: 60px;
+    font-weight: bold;
+    font-weight: 800; 
+    line-height: 64px;
+   
+}
+
+    #FLKA-text{
+    font-family: Rubik, sans-serif;
+    font-size: 25px;
+    font-weight: 600;
+    margin: 28px 0px 28px;
+  }
+
+
+
+  
+
+  .HMS-fitur-text {
+    color: #707070;
+    font-family: Rubik;
+  }
+
+  #fitur-HMS {
+    padding: 250px 0px 125px 0px;
+  }
+
+
+  .HMS-font{
+    font-family:Nunito Sans ;
+    font-weight: 600 !important;
+  }
+
+  .HMS-B-font{
+    font-family:sans-serif;
+    font-weight: 800;
+  }
+
+  .color-green{
+    color: #00CB8A  !important;
+  }
+
+  .color-purple{
+    color:#A175FF !important;
+  }
+
+  .color-blue{
+    color:#4F8EFF !important;
+  }
+
+  .color-black{
+    color: #2E2E2E !important;
+  }
+
+  .color-gray{
+    color: #737373 !important;
+  }
+
+  .bg-color-green{
+    background: #00DF98 !important;
+  }
+  .bg-color-purple{
+    background: #A175FF;
+  }
+  .bg-color-blue{
+    background: #4F8EFF;
+  }
+  .bg-color-gray{
+    background: #E6FCF5;
+  }
+
+  .bg-chart{
+    background: #E6FCF5;
+    padding: 10px;
+    border-radius: 20px;
+  }
+  
+  .square-text{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+  }
+
+.gambar-custom{
+    margin-left: 20px;
+    margin-top: 20px;
+}
+
+#container-account-setting {
+  margin-top: 50px;
+}
+
+.modul{
+  text-align: center;
+}
+
+.HMS-btn-green {
+  font-family: Nunito Sans !important;
+  font-weight: 700 !important;
+  width: 105px;
+  font-size: 36px;
+  border-radius: 5px;
+  border-color:transparent !important;
+  background-color: #00DF98 !important;
+  color: #ffffff !important;
+  box-shadow: 12px 24px 64px rgba(51, 229, 173, 0.32) !important;
+  cursor: pointer;
+}
+.HMS-btn-green:hover{
+  background-color:#00CB8A !important;
+  color: white !important;
+}
+
+.HMS-btn-non {
+  font-family: Nunito Sans;
+  font-weight: 700;
+  width: 105px;
+  font-size: 18px;
+  border-radius: 5px;
+  border-color:transparent;
+  background-color: #EAEAEA;
+  color: #ffffff;
+}
+
+#btn-coba-gratis {
+  width: 350px;
+}
+
+  #btn-jelajah {
+    width: 400px;
+    padding: 10px 24px;
+    font-size: 17px;
+    border-radius: 5px;
+  }
+
+
+.HMS-btn-blue {
+  font-family:Nunito Sans;
+  font-weight: 700 !important;
+  width: 105px;
+  font-size: 16px;
+  border-radius: 5px;
+  border-color:transparent;
+  background-color: #4F8EFF !important;
+  color: #ffffff !important;
+  box-shadow: 12px 24px 64px rgba(51, 229, 173, 0.32);
+  cursor: pointer;
+}
+
+.HMS-btn-blue:hover {
+  font-family: Nunito Sans;
+  width: 105px;
+  font-weight: bold;
+  border-radius: 5px;
+  font-size: 16px;
+  background-color: #4881E8;
+  box-shadow: 12px 24px 64px rgba(51, 229, 173, 0.32);
+  color: #ffffff;
+}
+
+.HMS-formlabel-style {
+  color: #737373;
+  font-family: Nunito Sans;
+}
+
+.HMS-btn-purple {
+  font-family: Nunito Sans;
+  font-weight: 700;
+  width: 105px;
+  font-size: 36px;
+  border-radius: 5px;
+  border-color:transparent;
+  background-color: #A175FF;
+  color: #ffffff;
+  box-shadow: 12px 24px 64px rgba(51, 229, 173, 0.32);
+  cursor: pointer;
+}
+
+.HMS-btn-purple:hover{
+  font-family: Nunito Sans;
+  font-weight: 700;
+  width: 105px;
+  font-size: 36px;
+  border-radius: 5px;
+  background-color:#7253B5;
+  color: white;
+  box-shadow: 12px 24px 64px rgba(51, 229, 173, 0.32);
+}
+
+
+.HMS-table-style thead {
+  color: rgb(255,255,255);
+  background-color: #00DF98;
+}
+
+.HMS-form-style {
+  background-color: #F8F8F8;
+  color: #000000;
+  border-radius: 5px;
+  font-family: Nunito Sans;
+  border: none;
+}
+.HMS-form-style::placeholder {
+  color: #BEBEBE;
+}
+
+.HMS-form-style.datepicker {
+  font-family: Rubik, sans-serif;
+  padding-left: 1vh;
+  cursor: pointer;
+}
+/* .HMS-form-style::placeholder {
+  color: #9e9e9e;
+  font-size: 1.8vh;
+} */
+.HMS-form-style[readonly] {
+  background-color: #F9F9F9;
+}
+
+
+.HMS-select-style {
+  border: none;
+  background-color: #F8F8F8;
+  color: #BEBEBE;
+  border-radius: 5px;
+  background-image: url("../img/icon_arrow_down.png") !important;
+  background-size: auto;
+  font-family: Nunito Sans;
+}
+
+.HMS-select-style:focus {
+  border: none;
+  background-color: #F8F8F8;
+  color: #000000;
+  border-radius: 5px;
+  background-image: url("../img/icon_arrow_up.png") !important;
+  background-size: auto;
+  font-family: Nunito Sans;
+}
+
+.HMS-btn-kembali-green {
+  border-radius: 5px;
+  border-color: #00DF98 !important; 
+  font-weight: 600;
+  font-family: Nunito Sans;
+  color: #00DF98 !important;
+}
+.HMS-btn-kembali-green:hover {
+  border-radius: 5px;
+  font-weight: 600;
+  font-family: Nunito Sans;
+  color: #00CB8A;
+  background-color: #E6FCF5;
+}
+
+.hms-input-group .input-group-append .input-group-text {
+  background-color: #F9F9F9;
+  border-radius: 4px;
+  cursor: pointer;
+  color: #00DF98;
+  text-decoration: none;
+  border: none;
+}
+.hms-input-group .input-group-append .input-group-text.red {
+  background-color: #00DF98;
+  color: #fff;
+}
+
+.space-icon{
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.space-text{
+  margin-top: 40px;
+  margin-bottom: 20px;
+}
+
+.background-text{
+  background: #E6FCF5;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+
+#footer p {
+  font-size: 12px;
+}
+
+#footer a {
+  color: rgb(255,255,255);
+  font-size: 12px;
+  /* font-family: Rubik, sans-serif; */
+}
+
+#footer {
+  background-color: #00CB8A;
+  /* min-height: 325px; */
+}
+
+.nav-link.dropdown-toggle::after {
+  display: none !important;
+}
+
+
+.hms-modul-p {
+  font-size: 12px;
+}
+
+.hms-modul-h {
+  color: #E44C53;
+  font-weight: normal;
+  font-size: 20px;
+  font-family: Rubik, sans-serif;
+}
+
+.tentang-hms {
+  background-image: url("img/bg-tentang-kami.png");
+  /* background-repeat: no-repeat; */
+  background-size: cover;
+}
+.hms-input-group .input-group-append .input-group-text {
+  background-color: #F9F9F9;
+  border-radius: 4px;
+  cursor: pointer;
+  color: #00DF98;
+  text-decoration: none;
+  border: none;
+}
+.hms-input-group .input-group-append .input-group-text.red {
+  background-color: #00DF98;
+  color: #fff;
+}
+
+.hidden-file {
+  display: none;
+}
+
+
+.modul-hover:hover{
+  background: #E6FCF5;
+  color: #00CB8A;
+  font-family: Rubik, sans-serif !important
+}
+
+.HMS-modul{
+  color: #2E2E2E;
+  font-weight: bold;
+  font-size: 30px;
+  font-family: Rubik, sans-serif;
+  padding-bottom: 20px;
+}
+
+.HMS-radio {
+  display: block;
+  position: relative;
+  padding-left: 35px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  font-size: 16px;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+.HMS-radio input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.HMS-radio:hover input ~ .checkmark {
+  background-color: #ccc;
+}
+
+.HMS-radio input:checked ~ .checkmark {
+  background-color: #eee;
+}
+
+.checkmark {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 25px;
+  width: 25px;
+  border: 2px #00DF98 solid;
+  border-radius: 50%;
+}
+
+.checkmark:after {
+  content: "";
+  position: absolute;
+  display: none;
+}
+
+.HMS-radio input:checked ~ .checkmark:after {
+  display: block;
+}
+
+.HMS-radio .checkmark:after {
+  top: 4px;
+  left: 3px;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: #00DF98;
+}
+
+.btn-modul {
+  border-color: #929292;
+  border-radius: 62px;
+  color: #929292 !important;
+}
+
+.btn-modul-active {
+  color: #ffffff !important;
+  background: #e44c48;
+  border-radius: 62px;
+}
+.link-modul {
+  color: #000;
+  text-decoration: none;
+}
+
+.link-modul:hover {
+  color: #000;
+  text-decoration: none;
+}
+
+.dropdown-item:hover {
+  background-color: #E6FCF5 !important;
+  transition: background-color 0.3s ease; 
+}
+
+.dropdown-item:active {
+  background-color: #E6FCF5;
+}
+
+.dropdown-item:focus {
+  outline: none;
+  background-color: #E6FCF5;
+}
+
+
+.bantuan-hms {
+  background-image: url("../../img/bg-pusat-bantuan.png");
+  /* background-repeat: no-repeat; */
+  background-size: cover;
+}
+
+.bantuan-title {
+  color: #000;
+  font-family: Sofia Sans;
+  font-weight: bold;
+}
+
+.question-pusat-bantuan-text1 {
+  color: #00DF98;
+  margin: 10px;
+}
+.question-pusat-bantuan-text2 {
+  color: #A175FF;
+  margin: 10px;
+}
+.question-pusat-bantuan-text3 {
+  color: #4F8EFF;
+  margin: 10px;
+}
+.question-green {
+  color: #00DF98;
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+.question-purple {
+  color: #A175FF;
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.card-bantuan1 {
+  background-image: url("../../img/card-bantuan1.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 30px 10px;
+  border-radius: 15px !important;
+  box-shadow: 16px 36px 64px 8px rgba(51, 229, 173, 0.36);
+}
+.card-bantuan1:hover {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../../img/card-bantuan1.png");
+}
+
+.card-bantuan2 {
+  background-image: url("../../img/card-bantuan2.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 30px 10px;
+  border-radius: 15px !important;
+  box-shadow: 16px 36px 64px 8px rgba(179, 146, 253, 0.36);
+}
+
+.card-bantuan2:hover {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../../img/card-bantuan2.png");
+}
+.link-support {
+  /* color: #707070; */
+  color: #000;
+  font-size: 20px;
+  font-family: Rubik, sans-serif;
+  position: relative;
+  top: 3px;
+}
+.support-header {
+  border-radius: 8px;
+}
+.card-bantuan-desc1 {
+  color: #fff;
+  font-family: Sofia Sans;
+  font-weight: 800;
+}
+
+.card-bantuan-desc2 {
+  color: #fff;
+  font-size: 24px;
+}
+
+.card-footer {
+  background-color: transparent;
+  border-top: transparent;
+  justify-content: center;
+  display: flex;
+}
+
+.btn-bantuan1 {
+  width: 310px; 
+  height: 72px; 
+  padding-left: 16px; 
+  padding-right: 16px; 
+  padding-top: 4px; 
+  padding-bottom: 4px; 
+  border-radius: 4px; 
+  border: 3.50px white solid; 
+  justify-content: center; 
+  align-items: center; 
+  display: inline-flex;
+  color: #fff;
+  font-size: 30px;
+  font-weight: 600;
+}
+
+.btn-bantuan1:hover {
+  border-radius: 4px;
+  color: #00DF98;
+  background-color: #fff;
+  text-decoration: none;
+}
+
+.btn-bantuan2 {
+  width: 310px; 
+  height: 72px; 
+  padding-left: 16px; 
+  padding-right: 16px; 
+  padding-top: 4px; 
+  padding-bottom: 4px; 
+  border-radius: 4px; 
+  border: 3.50px white solid; 
+  justify-content: center; 
+  align-items: center; 
+  display: inline-flex;
+  color: #fff;
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.btn-bantuan2:hover {
+  border-radius: 4px;
+  color: #A175FF;
+  background-color: #fff;
+  text-decoration: none;
+}
+.square-text{
+  margin-top: 20px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+}
+
+.partner-shadow{
+  box-shadow: 8px 16px 24px rgba(137.06, 137.06, 137.06, 0.25); 
+  height: 350px; 
+  padding: 10px;
+}
+.faq-hms {
+  background-image: url("../../img/bg-faq.png");
+  /* background-repeat: no-repeat; */
+  background-size: cover;
+}
+.kontak-hms {
+  background-image: url("../../img/bg-kontak.png");
+  /* background-repeat: no-repeat; */
+  background-size: cover;
+}
+#btn-login{
+  border-radius: 5px;
+  width: 100%;
+}
+#btn-daftar{
+  border-radius: 5px;
+  width: 100%;
+}
+.HMS-login-p {
+  font-size: 24px;
+  padding-top: 0px;
+  margin-top: 30px;
+  font-family: Nunito Sans;
+}
+.bold-text {
+  font-weight: bold;
+}
+.HMS-form-style {
+  background-color: #F8F8F8 !important;
+  color: #000000;
+  border-radius: 5px;
+  font-family: Nunito Sans;
+  border: none !important;
+}
+.HMS-form-style::placeholder {
+  color: #BEBEBE;
+}
+.HMS-form-style.datepicker {
+  font-family: Rubik, sans-serif;
+  padding-left: 1vh;
+  cursor: pointer;
+}
+.HMS-form-style[readonly] {
+  background-color: #F9F9F9;
+}
+.hms-form-col-head-style {
+  font-size: 18px;
+  color: #e44c53;
+  font-family: Rubik, sans-serif;
+}
+.HMS-formlabel-style {
+  color: #737373;
+  font-family: Nunito Sans;
+}
+
+#heading-dash {
+  margin-top: 120px;
+}
+
+.nav-hms-style {
+  color: rgb(0, 0, 0) !important;
+  font-family: Rubik, sans-serif;
+}
+
+.custom-profile-drop {
+  text-decoration: none;
+}
+
+/* Tampilkan underline saat di-hover atau di-fokuskan */
+.custom-profile-drop:hover,
+.custom-profile-drop:focus {
+  text-decoration: underline;
+}
+#profile {
+  background-color: rgba(255,255,255,0);
+  color: #00DF98 !important;
+  font-size: 26px;
+  margin-left: 10px;
+}
+
+.col-modul-dashboard {
+  border-radius: 8px;
+  margin: 5px;
+  color: #000 !important;
+  font-family: Nunito Sans;
+  font-size: 12px;
+  padding: 10px 15px;
+}
+
+#col-bg-green {
+  background-color: #E6FCF5;
+  border: #E6FCF5 2px solid;
+}
+
+#col-bg-green:hover {
+  border: #00DF98 2px solid;
+}
+
+#col-bg-green a:hover {
+  color: #00DF98;
+}
+
+#col-bg-blue {
+  background-color: #EDF4FF;
+  border: #EDF4FF 2px solid;
+}
+
+#col-bg-blue:hover {
+  border: #4F8EFF 2px solid;
+}
+
+#col-bg-blue a:hover {
+  color: #4F8EFF;
+}
+
+#col-bg-purple {
+  background-color: #F6F1FF;
+  border: #F6F1FF 2px solid;
+}
+
+#col-bg-purple:hover {
+  border: #A175FF 2px solid;
+}
+
+#col-bg-purple a:hover {
+  color: #A175FF;
+}
+
+#col-pasien-terdaftar {
+  background-color: #00DF98;
+}
+
+#col-kunjungan-loket {
+  background-color: #A175FF;
+}
+
+#col-kunjungan-bpjs {
+  background-color: #4F8EFF;
+}
+
+#col-new-pasien {
+  background-color: #00DF98;
+}
+
+#col-this-month {
+  background-color: #A175FF;
+}
+
+.col-dash-stat {
+  border-radius: 8px;
+  margin: 5px;
+  color: #fff !important;
+  font-family: Nunito Sans !important;
+  font-size: 14px;
+  padding: 10px 15px;
+  box-shadow: 8px 16px 36px 4px rgba(51, 229, 173, 0.36);
+}
+
+#row-stat-dash{
+  margin-top: 50px;
+}
+
+.dash-h {
+  margin: 0px;
+  font-size: 24px;
+  /* font-family: Sofia Sans; */
+  font-weight: 600;
+}
+
+.col-dash-chart {
+  box-sizing: content-box;
+  -ms-transform: rotate(0deg);
+  -webkit-transform: rotate(0deg);
+  transform: rotate(0deg);
+  -ms-transform-origin: center;
+  -webkit-transform-origin: center;
+  transform-origin: center;
+  cursor: default;
+  margin-top: 0px;
+  margin-right: 0px;
+  margin-left: 0px;
+  border-radius: 10px;
+  box-shadow: 8px 16px 24px rgba(137.06, 137.06, 137.06, 0.25);
+  padding: 20px;
+  margin-bottom: 20px;
+  background-color: #fff;
+}
+
+table th {
+  text-align: center;
+}
+
+

@@ -1,0 +1,545 @@
+
+
+html {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: 'Open Sans', serif;
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  -webkit-font-smoothing: antialiased;
+  overflow: -moz-scrollbars-none;
+  -ms-overflow-style: none;
+}
+
+
+  @font-face {
+    font-family: square721-bt_bold;
+    src: url(assets/square721-bt-bold.ttf);
+  }
+  
+  @font-face {
+    font-family: square721-bt_roman;
+    src: url(assets/square721-bt-bold.ttf);
+  }
+  
+  @font-face {
+    font-family: source-sans-pro_regular;
+    src: url(assets/sourcesanspro-regular.otf);
+  }
+  
+  @font-face {
+    font-family: source-sans-pro_bold;
+    src: url(assets/sourcesanspro-bold.otf);
+  }
+ .main-content{
+         
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-image: url("assets/x287271-p6kat8-570.png");
+}
+.pendaftaran {  
+  margin-left: -15px !important;
+  background-color: rgba(227, 248, 254, 0.5);  
+   
+}  
+    .judul-utama {
+  text-align: center;  
+  color: rgba(15, 170, 201, 1);
+  -webkit-text-stroke: 1.00px rgba(0, 0, 0, 0); 
+  padding-top: 20px;
+  font-family: 'Square721 BT', Arial;
+}
+
+.judul-utama-slim { 
+  font-weight: 100;
+  font-size: 32.00px;  
+}
+
+.judul-utama-weight { 
+  font-weight: 700; 
+  font-size: 32.00px; 
+}
+.group-51{
+  margin-top: 10px;
+}
+.rectangle-22 { 
+  display: block;
+  position: absolute;
+  box-sizing: content-box;
+  -ms-transform: rotate(0.00deg);
+  -webkit-transform: rotate(0.00deg);
+  transform: rotate(0.00deg);
+  -ms-transform-origin: center;
+  -webkit-transform-origin: center;
+  transform-origin: center;
+  opacity: 1;
+  cursor: default;
+  margin-top: 0.00px;
+  margin-right: 0.00px;
+  margin-bottom: 0.00px;
+  margin-left: 0.00px;
+  padding-top: 0.00px;
+  padding-right: 0.00px;
+  padding-bottom: 0.00px;
+  padding-left: 0.00px;
+  overflow-x: unset;
+  overflow-y: unset;
+  background-color: transparent;
+  width: 436.00px;  
+  top: 33.00px;
+  
+}
+.group-49 {
+  /*opacity: 0.6000000238418579*/
+  box-sizing: content-box;
+  -ms-transform: rotate(0.00deg);
+  -webkit-transform: rotate(0.00deg);
+  transform: rotate(0.00deg);
+  -ms-transform-origin: center;
+  -webkit-transform-origin: center;
+  transform-origin: center; 
+  cursor: default;
+  margin-top: 0.00px;
+  margin-right: 0.00px;
+  margin-bottom: 0.00px;
+  margin-left: 0.00px;
+  padding-top: 0.00px;
+  padding-right: 0.00px;
+  padding-bottom: 0.00px;
+  padding-left: 0.00px;
+  background-color: rgba(255, 255, 255, 0.7);
+  border-bottom-color: rgba(112, 112, 112, 1);
+  border-bottom-style: none;
+  border-bottom-width: 1.00px;
+  border-left-color: rgba(112, 112, 112, 1);
+  border-left-style: none;
+  border-left-width: 1.00px;
+  border-right-color: rgba(112, 112, 112, 1);
+  border-right-style: none;
+  border-right-width: 1.00px;
+  border-top-color: rgba(112, 112, 112, 1);
+  border-top-style: none;
+  border-top-width: 1.00px;
+  border-top-left-radius: 10.00px;
+  border-top-right-radius: 10.00px;
+  border-bottom-left-radius: 10.00px;
+  border-bottom-right-radius: 10.00px;
+  -webkit-filter: drop-shadow(0px 5px 15px rgba(0, 0, 0, 0.1607843137254902));
+  filter: drop-shadow(0px 5px 15px rgba(0, 0, 0, 0.1607843137254902));
+
+}
+.rectangle-22 .pendaftarane5f26d81 {
+     
+  text-align: center;
+  line-height: 31.00px;
+  letter-spacing: 0.00px;
+  color: rgba(0, 141, 170, 1);
+  -webkit-text-stroke: 1.00px rgba(0, 0, 0, 0);
+  font-size: 24.00px;
+  font-weight: 200;
+  font-style: normal;
+  font-family: square721-bt_roman, Arial;
+  box-shadow: none;
+  margin: 10px 0 30px 0;
+  padding-top: 30px;
+} 
+.rectangle-22 .label-form{ 
+  font-size: 14.00px;
+  font-weight: 400;
+  font-style: normal;
+  font-family: source-sans-pro_regular, Arial; 
+
+}
+.rectangle-22 .form-field{
+  padding-right: 20px;
+} 
+
+.btn-submit {
+     
+  background-color: rgba(15, 170, 201,0.7);
+  border-bottom-color: rgba(228, 228, 228, 1);
+  border-bottom-style: none;
+  border-bottom-width: 1.50px;
+  border-left-color: rgba(228, 228, 228, 1);
+  border-left-style: none;
+  border-left-width: 1.50px;
+  border-right-color: rgba(228, 228, 228, 1);
+  border-right-style: none;
+  border-right-width: 1.50px;
+  border-top-color: rgba(228, 228, 228, 1);
+  border-top-style: none;
+  border-top-width: 1.50px;
+  border-top-left-radius: 10.00px;
+  border-top-right-radius: 10.00px;
+  border-bottom-left-radius: 10.00px;
+  border-bottom-right-radius: 10.00px;
+  -webkit-filter: drop-shadow(0px 3px 6px rgba(0, 0, 0, 0.1607843137254902));
+  filter: drop-shadow(0px 3px 6px rgba(0, 0, 0, 0.1607843137254902));
+  font-size: 16.00px;
+  font-weight: 200;
+  font-style: normal;
+  font-family: source-sans-pro_bold, Arial; 
+  color: rgba(253, 253, 253, 1);
+  padding: 8px 30px; 
+}
+.btn-submit:hover {
+  background-color: rgba(15, 170, 201, 1);
+}
+.btn-no{
+   color: rgba(15, 170, 201, 0.8);
+  -webkit-text-stroke: 1.00px rgba(0, 0, 0, 0);
+  font-size: 16.00px; 
+  font-style: normal;
+  font-family: source-sans-pro_regular, Arial;
+  margin-right: 10px;
+  border: 2px solid rgba(15, 170, 201, 0.7);
+  border-radius: 5px; 
+  padding: 8px 20px 8px 20px; 
+}
+.btn-no:hover{
+  background-color: rgba(15, 170, 201, 1);
+  color: #fff;
+  text-decoration: none;
+}
+form{
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+input[type=text],input[type=email],input[type=password],input[type="date"]{
+  box-sizing: border-box;
+  -ms-transform: rotate(0.00deg);
+  -webkit-transform: rotate(0.00deg);
+  transform: rotate(0.00deg);
+  -ms-transform-origin: center;
+  -webkit-transform-origin: center;
+  transform-origin: center;
+  opacity: 1;
+  cursor: default;
+  margin-top: 0.00px;
+  margin-right: 0.00px;
+  margin-bottom: 0.00px;
+  margin-left: 0.00px;
+  padding-top: 0.00px;
+  padding-right: 0.00px;
+  padding-bottom: 0.00px;
+  padding-left: 0.00px;
+  background-color: rgba(255, 255, 255, 1);
+  border-bottom-color: rgba(228, 228, 228, 1);
+  border-bottom-style: solid;
+  border-bottom-width: 1.50px;
+  border-left-color: rgba(228, 228, 228, 1);
+  border-left-style: solid;
+  border-left-width: 1.50px;
+  border-right-color: rgba(228, 228, 228, 1);
+  border-right-style: solid;
+  border-right-width: 1.50px;
+  border-top-color: rgba(228, 228, 228, 1);
+  border-top-style: solid;
+  border-top-width: 1.50px;
+  border-top-left-radius: 10.00px;
+  border-top-right-radius: 10.00px;
+  border-bottom-left-radius: 10.00px;
+  border-bottom-right-radius: 10.00px;
+  box-shadow: none;
+  font-size: 14.00px; 
+  font-style: normal;
+  font-family: source-sans-pro_regular, Arial;
+  line-height: 42.00px;
+  height: 40px;
+  padding-left: 10px;
+}
+
+input[type=text]:focus ,input[type=password]:focus,input[type=email]:focus,input[type="date"]:focus{
+  background-color: transparent;
+  border-color: inherit;
+  -webkit-box-shadow: none;
+  box-shadow: none;
+} 
+.sidebar-control{
+  padding-left: 30px;
+}
+.jadwal-praktik-hari-ini {
+  background-color: rgba(255, 255, 255, 0);
+  text-align: left;
+  line-height: 32.00px;
+  letter-spacing: 0.00px;
+  color: rgba(245, 245, 245, 1);
+  -webkit-text-stroke: 1.00px rgba(0, 0, 0, 0);
+  font-size: 28.00px;
+  font-weight: 700;
+  font-style: normal;
+  font-family: square721-bt_bold, Arial;  
+}
+.nama-poli {
+  color: rgba(245, 245, 245, 1);
+  font-weight: 700;
+  font-style: normal;
+  font-size: 20.00px;
+  font-family: 'Square721 BT', Arial;
+  letter-spacing: 0; 
+  padding-top:30px;
+  padding-bottom:10px; 
+}
+.dokter-poli {
+  color: rgba(245, 245, 245, 1);
+  font-weight: 200;
+  font-style: normal;
+  font-size: 18.00px;
+  font-family: 'Square721 BT', Arial;
+  letter-spacing: 0; 
+  padding-left: 20px; 
+}
+.jadwal-poli {
+  color: rgba(245, 245, 245, 1);
+  font-weight: 200;
+  font-style: normal;
+  font-size: 18.00px;
+  font-family: 'Square721 BT', Arial;
+  letter-spacing: 0; 
+}
+hr.hr-jadwal-praktek {
+  border-top: 1px solid white; 
+  margin:20px 30px 20px 0px; 
+}
+
+
+/* The sidebar menu */
+.sidebar2 {
+  height: 100%; /* 100% Full-height */
+  width: 0; /* 0 width - change this with JavaScript */
+  position: fixed; /* Stay in place */
+  z-index: 1; /* Stay on top */
+  top: 0;
+  left: 0;
+  background-color: rgba(15, 170, 201, 1); 
+  overflow-x: hidden; /* Disable horizontal scroll */
+  padding-top: 60px; /* Place content 60px from the top */
+  transition: 0.5s; /* 0.5 second transition effect to slide in the sidebar */
+
+} 
+.sidebar-scroll{
+  padding-bottom: 120px;  
+}
+/* The sidebar links */
+.sidebar2 a {
+  padding: 8px 8px 8px 32px;
+  text-decoration: none;
+  font-size: 25px;
+  color: #818181;
+  display: block;
+  transition: 0.3s;
+  overflow-y: auto; 
+}
+
+/* When you mouse over the navigation links, change their color */
+.sidebar2 a:hover {
+  color: #f1f1f1;
+}
+
+/* Position and style the close button (top right corner) */
+.sidebar2 .closebtn2 {
+  position: absolute;
+  top: 0;
+  right: 25px;
+  font-size: 36px;
+  margin-left: 50px;
+  color: white;
+  text-decoration: none;
+}
+
+/* The button used to open the sidebar */
+.openbtn2 {
+  font-size: 20px;
+  cursor: pointer;
+  background-color: rgba(15, 170, 201, 1);
+  color: white;
+  padding: 10px 0px;
+  border: none;  
+  border-top-right-radius:2em; 
+  border-top-right-radius:2em;
+  border-bottom-right-radius:2em; 
+  border-bottom-right-radius:2em;
+}
+
+.openbtn2:hover {
+  background-color: rgba(15, 170, 201, 0.5);
+}
+
+/* Style page content - use this if you want to push the page content to the right when you open the side navigation */
+#main {
+ /* transition: margin-left .5s;*/ /* If you want a transition effect */
+  
+}
+.img-sidebar{ 
+  width:50%;
+}
+
+/* On smaller screens, where height is less than 450px, change the style of the sidenav (less padding and a smaller font size) */
+@media screen and (max-height: 450px) {
+  .sidebar2 {padding-top: 15px;}
+  .sidebar2 a {font-size: 18px;}
+}
+
+
+
+[class*="col-lg-"] {
+  width: 100%;
+}
+
+@media only screen and (min-width: 768px) {
+  /* For desktop: */
+  .col-lg-1 {width: 8.33%;}
+  .col-lg-2 {width: 16.66%;}
+  .col-lg-3 {width: 25%;}
+  .col-lg-4 {width: 33.33%;}
+  .col-lg-5 {width: 41.66%;}
+  .col-lg-6 {width: 50%;}
+  .col-lg-7 {width: 58.33%;}
+  .col-lg-8 {width: 66.66%;}
+  .col-lg-9 {width: 75%;}
+  .col-lg-10 {width: 83.33%;}
+  .col-lg-11 {width: 91.66%;}
+  .col-lg-12 {width: 100%;}
+  
+} 
+
+/* 
+  ##Device = Desktops
+  ##Screen = 1281px to higher resolution desktops
+*/
+
+@media (min-width: 1281px) {
+   
+  .rectangle-22 { 
+    margin-left: 50px;
+  }
+  label.label-form{
+    padding-left: 50px;
+  }
+  .rectangle-22 .form-field{
+    padding-right: 50px;
+  } 
+}
+
+/* 
+  ##Device = Laptops, Desktops
+  ##Screen = B/w 1025px to 1280px
+*/
+
+@media (min-width: 1025px) and (max-width: 1280px) {
+   
+  .rectangle-22 { 
+    margin-left: 50px;
+  }
+  label.label-form{
+    padding-left: 50px;
+  }
+  .rectangle-22 .form-field{
+    padding-right: 50px;
+  } 
+  .jadwal-poli{
+    padding-left: 30px;
+  }
+}
+
+/* 
+  ##Device = Tablets, Ipads (portrait)
+  ##Screen = B/w 768px to 1024px
+*/
+
+@media (min-width: 768px) and (max-width: 1024px) {
+   
+  .rectangle-22 { 
+    margin-left: 10px;
+  }
+  label.label-form{
+    padding-left: 50px;
+  }
+  .rectangle-22 .form-field .tgl_lahir{
+    width: 90%;
+  } 
+  .jadwal-poli{
+    padding-left: 30px;
+  }
+}
+
+/* 
+  ##Device = Tablets, Ipads (landscape)
+  ##Screen = B/w 768px to 1024px
+*/
+
+@media (min-width: 768px) and (max-width: 1024px) and (orientation: landscape) {
+   .rectangle-22 { 
+    margin-left: 10px;
+  }
+  label.label-form{
+    padding-left: 50px;
+  }
+  .rectangle-22 .form-field .tgl_lahir{
+    width: 90%;
+  }
+}
+
+/* 
+  ##Device = Low Resolution Tablets, Mobiles (Landscape)
+  ##Screen = B/w 481px to 767px
+*/
+
+@media (min-width: 481px) and (max-width: 767px) {
+  .group-51{
+    margin-top: 60px;
+  }
+  .rectangle-22 { 
+    margin-left: 0px;
+  }
+  .rectangle-22 .form-group{
+    margin-left: 10px;
+    margin-right: 10px;
+  } 
+  .rectangle-22 .form-field .tgl_lahir{
+    width: 80%;
+  }
+  .antrian-nomor{
+    text-align: right;
+    font-size: 86.00px;
+  } 
+  .jadwal-poli{
+    padding-left: 30px;
+  }
+}
+
+/* 
+  ##Device = Most of the Smartphones Mobiles (Portrait)
+  ##Screen = B/w 320px to 479px
+*/
+
+@media (min-width: 320px) and (max-width: 480px) {
+  .group-51{
+    margin-top: 60px;
+  }
+  .rectangle-22 { 
+    margin-left: 0px;
+  }
+  .rectangle-22 .form-group{
+    margin-left: 10px;
+    margin-right: 10px;
+  } 
+  .rectangle-22 .form-field .tgl_lahir{
+    width: 80%;
+  }
+
+  .antrian-nomor{
+    text-align: right;
+    font-size: 86.00px;
+  } 
+  .jadwal-poli{
+    padding-left: 30px;
+  }
+}
+
